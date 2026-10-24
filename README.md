@@ -8,6 +8,12 @@ these options yet.
 
 The HTML and CSS for the pages is also almost entirely generated using ChatGPT.
 
+## Updating packages
+
+Run
+```commandline
+uv lock --upgrade
+```
 
 ## Setting up
 
