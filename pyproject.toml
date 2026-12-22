@@ -8,6 +8,7 @@ dependencies = [
     "aiofiles>=25.1.0",
     "aiohttp>=3.14.3",
     "beautifulsoup4>=4.15.0",
+    "brotli>=1.2.1",
     "fastapi>=0.141.1",
     "htmlmin2>=0.1.13",
     "instagrapi>=2.6.9",
